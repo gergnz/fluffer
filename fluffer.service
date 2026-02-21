@@ -1,0 +1,16 @@
+[Unit]
+Description=Fluffer HTTP Server
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/fluffer
+Environment="FLUFFER_CONFIG=/etc/fluffer/config.toml"
+Environment="FLUFFER_PORT=7111"
+Restart=on-failure
+RestartSec=5s
+User=fluffer
+Group=fluffer
+
+[Install]
+WantedBy=multi-user.target

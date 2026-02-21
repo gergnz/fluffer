@@ -1,0 +1,17 @@
+# Fluffer Configuration File
+# Copy this to /etc/fluffer/config.toml and customize
+
+# Node name (default: short hostname)
+# node_name = "my-server"
+
+# Show system uptime (default: true)
+# show_uptime = true
+
+# List of process names to monitor (exact match)
+# process_list = ["nginx", "postgres", "redis-server"]
+
+# List of nodes to aggregate (IP addresses or hostnames)
+# aggregate_list = ["192.168.1.10", "192.168.1.11", "192.168.1.12"]
+
+# Aggregation polling interval in seconds (10-3600, default: 300)
+# aggregate_run = 300
